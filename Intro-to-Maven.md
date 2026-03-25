@@ -12,7 +12,7 @@ Step 3a-d) My build was successful, and all compiled classes are now in `target/
 
 Step 4) After running Maven clean again, only the compiled class was removed.
 
-Step 5a-d) Now the test class was compiled and is in `target/test-classes/edu/studio/sample`. Only one test was run (edu.studio.sample.SampleTest), which passed. The plugins that were used in the test phase were `resources:3.3.1:resources`, `compiler:3.13.0:compile`, `resources:3.3.1:testResources`, `compiler:3.13.0:testCompile`, and `surefire:3.5.5:test`. 
+Step 5a-d) Now the test class was compiled and is in `target/test-classes/edu/studio/sample`. Only one test was run (edu.studio.sample.SampleTest), which passed. The plugins that were used in the test phase were `resources:3.3.1`, `compiler:3.13.0`, `resources:3.3.1`, and `surefire:3.5.5`. 
 
 Step 6a-c) The final output of the package phase is building the `maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar`. The maven-assembly-plugin was used to produce the jar with dependencies. The .jar archive has the compiled `ConsoleApp.class` in `edu/studio/sample` and the `META-INF` directory with the pom.xml and pom.properties (in `/maven/edu.studio/maven-lab`). This is what I would expect since I see the compiled source code (without the test classes) and the dependencies/plugins needed as described in the pom.xml.
 

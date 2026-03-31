@@ -25,6 +25,7 @@ Step 7b) The output of the application during execution was "Hello Maven".
 ## Part 2 - Maven Site
 1. Running `checkstyle:checkstyle` goal outputs the checkstyle warnings in the console and also creates a `target/reports/checkstyle.html` file with the same warnings report. 
 2. a) Running `checkstyle:check` with `failOnViolation` set to false executes the same checkstyle audit as before and completes the build.
+
    b) Running `checkstyle:check` with `failOnViolation` set to true checks for violations. Since some were found, the goal halts execution. 
 3. The violations found were:
 
